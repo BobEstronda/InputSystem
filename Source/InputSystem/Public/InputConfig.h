@@ -28,7 +28,7 @@ struct FInputActionMapping
     GENERATED_BODY()
 
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "InputSystem|Member")
-    UInputAction* InputAction;
+    UInputAction* InputAction = nullptr;
 
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "InputSystem|Member")
     TSubclassOf<UInputResponse> InputResponseClass;
@@ -41,7 +41,7 @@ class INPUTSYSTEM_API UInputConfig : public UDataAsset
 	
 public:
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "InputSystem|Member")
-    UInputMappingContext* MappingContext;
+    UInputMappingContext* MappingContext = nullptr;
 
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "InputSystem|Member")
     TArray<FInputActionMapping> ActionMappings;
